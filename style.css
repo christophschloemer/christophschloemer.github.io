@@ -23,7 +23,7 @@ body {
 .site-header,
 main,
 .site-footer {
-  max-width: 44rem;
+  max-width: 54rem;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
