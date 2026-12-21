@@ -101,6 +101,14 @@ a:hover { text-decoration: underline; }
 .paper p { margin: 0; }
 .paper-title { font-weight: 600; }
 .paper-meta { color: var(--muted); }
+.paper .abstract {
+  margin-top: 0.6rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  text-align: justify;
+  hyphens: auto;
+}
+.abstract-label { font-style: italic; }
 
 .entries {
   display: grid;
